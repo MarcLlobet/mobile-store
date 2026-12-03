@@ -338,7 +338,7 @@ const eslintConfig = defineConfig([
       // Code handed to addInitScript runs in the browser, where the DOM lib types
       // over-promise — startViewTransition is not on every engine.
       "@typescript-eslint/no-unnecessary-condition": "off",
-      // static-server.mjs is a CLI entry point that Playwright spawns.
+      // static-server.mts is a CLI entry point that Playwright spawns.
       "unicorn/no-process-exit": "off",
       "sonarjs/no-os-command-from-path": "off",
     },

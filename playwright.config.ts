@@ -17,7 +17,7 @@ export default defineConfig({
   },
   projects: [{ name: "chromium", use: devices["Desktop Chrome"] }],
   webServer: {
-    command: "node e2e/static-server.mjs",
+    command: "node e2e/static-server.mts",
     url: BASE_URL,
     reuseExistingServer: !process.env.CI,
     timeout: 60_000,
